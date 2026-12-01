@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T05:41:29Z",
+    "generated_at": "2026-12-01T05:40:13Z",
     "model_name": "Model 2 (Catcher)",
     "model_version": "v3.0.17",
     "windows": [
@@ -16,30 +16,35 @@
     "threshold_strategy": {
       "M_plus": {
         "strategy": "Fixed",
-        "threshold": 0.7437687605937361,
+        "threshold": 0.7461464105725508,
         "status": "FEASIBLE"
       },
       "M5_plus": {
         "strategy": "Baseline",
         "thresholds": {
-          "LOW": 0.9942248089931194,
-          "MEDIUM": 0.9824623102292678,
-          "HIGH": 0.9959625078335698
+          "LOW": 0.9950193161978818,
+          "MEDIUM": 0.9765048744842094,
+          "HIGH": 0.9966058750131905
         },
         "status": "FEASIBLE"
       },
       "X_plus": {
         "strategy": "TPM",
-        "use_fallback": true,
+        "use_fallback": false,
         "n_windows": null,
-        "threshold": 0.9007877111434937
+        "baseline_thresholds": {
+          "LOW": 0.9987657070159912,
+          "MEDIUM": 0.9772393703460693,
+          "HIGH": 0.9928972721099854
+        },
+        "tpm_delta_model_path": "tpm_delta_model.pkl"
       }
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-11-26"
+      "end": "2026-11-27"
     },
-    "n_days_verified": 262
+    "n_days_verified": 263
   },
   "summary": {
     "M_plus": {
