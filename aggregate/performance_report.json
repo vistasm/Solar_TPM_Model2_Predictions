@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T05:40:12Z",
+    "generated_at": "2026-12-14T05:40:24Z",
     "model_name": "Model 2 (Catcher)",
     "model_version": "v3.0.17",
     "windows": [
@@ -42,9 +42,9 @@
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-12-09"
+      "end": "2026-12-10"
     },
-    "n_days_verified": 275
+    "n_days_verified": 276
   },
   "summary": {
     "M_plus": {
